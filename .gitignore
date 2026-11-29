@@ -1,0 +1,10 @@
+﻿__pycache__/
+*.pyc
+.venv/
+hardware/impl/
+hardware/temp/
+*.gprj.user
+*.fs
+*.bin
+*.vcd
+*.vvp
