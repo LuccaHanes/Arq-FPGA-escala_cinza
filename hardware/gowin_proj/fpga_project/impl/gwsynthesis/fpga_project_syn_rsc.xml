@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="top" Register="20" Lut="62" T_Register="65(20)" T_Alu="129(0)" T_Lut="298(62)" T_MULTADDALU18X18="2(0)" T_Bsram="24(0)">
+ <SubModule name="u_rom" Bsram="24" T_Bsram="24(24)"/>
+ <SubModule name="u_conversor" MULTADDALU18X18="2" T_MULTADDALU18X18="2(2)"/>
+ <SubModule name="u_hdmi" T_Register="45(0)" T_Alu="129(0)" T_Lut="236(0)">
+  <SubModule name="enc_b" Register="15" Alu="41" Lut="88" T_Register="15(15)" T_Alu="41(41)" T_Lut="88(88)"/>
+  <SubModule name="enc_g" Register="15" Alu="47" Lut="69" T_Register="15(15)" T_Alu="47(47)" T_Lut="69(69)"/>
+  <SubModule name="enc_r" Register="15" Alu="41" Lut="79" T_Register="15(15)" T_Alu="41(41)" T_Lut="79(79)"/>
+ </SubModule>
+</Module>

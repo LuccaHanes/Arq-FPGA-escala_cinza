@@ -1,0 +1,62 @@
+[
+ {
+  "InstFile" : "C:/Users/Outro acesso/Desktop/Arq-FPGA-escala_cinza/hardware/gowin_proj/fpga_project/src/top.sv",
+  "InstLine" : 1,
+  "InstName" : "top",
+  "ModuleFile" : "C:/Users/Outro acesso/Desktop/Arq-FPGA-escala_cinza/hardware/gowin_proj/fpga_project/src/top.sv",
+  "ModuleLine" : 1,
+  "ModuleName" : "top",
+  "SubInsts" : [
+   {
+    "InstFile" : "C:/Users/Outro acesso/Desktop/Arq-FPGA-escala_cinza/hardware/gowin_proj/fpga_project/src/top.sv",
+    "InstLine" : 103,
+    "InstName" : "u_rom",
+    "ModuleFile" : "C:/Users/Outro acesso/Desktop/Arq-FPGA-escala_cinza/hardware/gowin_proj/fpga_project/src/rom_imagem.sv",
+    "ModuleLine" : 1,
+    "ModuleName" : "rom_imagem"
+   },
+   {
+    "InstFile" : "C:/Users/Outro acesso/Desktop/Arq-FPGA-escala_cinza/hardware/gowin_proj/fpga_project/src/top.sv",
+    "InstLine" : 109,
+    "InstName" : "u_conversor",
+    "ModuleFile" : "C:/Users/Outro acesso/Desktop/Arq-FPGA-escala_cinza/hardware/gowin_proj/fpga_project/src/rgb2gray.sv",
+    "ModuleLine" : 1,
+    "ModuleName" : "rgb2gray"
+   },
+   {
+    "InstFile" : "C:/Users/Outro acesso/Desktop/Arq-FPGA-escala_cinza/hardware/gowin_proj/fpga_project/src/top.sv",
+    "InstLine" : 132,
+    "InstName" : "u_hdmi",
+    "ModuleFile" : "C:/Users/Outro acesso/Desktop/Arq-FPGA-escala_cinza/hardware/gowin_proj/fpga_project/src/hdmi_tx.sv",
+    "ModuleLine" : 1,
+    "ModuleName" : "hdmi_tx",
+    "SubInsts" : [
+     {
+      "InstFile" : "C:/Users/Outro acesso/Desktop/Arq-FPGA-escala_cinza/hardware/gowin_proj/fpga_project/src/hdmi_tx.sv",
+      "InstLine" : 20,
+      "InstName" : "enc_b",
+      "ModuleFile" : "C:/Users/Outro acesso/Desktop/Arq-FPGA-escala_cinza/hardware/gowin_proj/fpga_project/src/hdmi_tx.sv",
+      "ModuleLine" : 78,
+      "ModuleName" : "tmds_encoder"
+     },
+     {
+      "InstFile" : "C:/Users/Outro acesso/Desktop/Arq-FPGA-escala_cinza/hardware/gowin_proj/fpga_project/src/hdmi_tx.sv",
+      "InstLine" : 21,
+      "InstName" : "enc_g",
+      "ModuleFile" : "C:/Users/Outro acesso/Desktop/Arq-FPGA-escala_cinza/hardware/gowin_proj/fpga_project/src/hdmi_tx.sv",
+      "ModuleLine" : 78,
+      "ModuleName" : "tmds_encoder"
+     },
+     {
+      "InstFile" : "C:/Users/Outro acesso/Desktop/Arq-FPGA-escala_cinza/hardware/gowin_proj/fpga_project/src/hdmi_tx.sv",
+      "InstLine" : 22,
+      "InstName" : "enc_r",
+      "ModuleFile" : "C:/Users/Outro acesso/Desktop/Arq-FPGA-escala_cinza/hardware/gowin_proj/fpga_project/src/hdmi_tx.sv",
+      "ModuleLine" : 78,
+      "ModuleName" : "tmds_encoder"
+     }
+    ]
+   }
+  ]
+ }
+]
